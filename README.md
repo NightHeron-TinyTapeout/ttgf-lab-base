@@ -1,3 +1,9 @@
+# GF 教学公共起点
+
+状态：官方 GF 模板骨架，尚未实现课程设计，不能直接提交。
+
+维护者以此生成每个独立课程仓库。不要让学生修改同一个公共模板。
+
 ![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
 
 # Tiny Tapeout Verilog Project Template
